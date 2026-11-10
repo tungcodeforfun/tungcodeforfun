@@ -13,7 +13,7 @@ Senior Software Engineer in New York City. I build the backend systems behind a 
 
 | Project | Description |
 | --- | --- |
-| [tcg-price-tracker](https://github.com/tungcodeforfun/tcg-price-tracker) | Full-stack TCG price tracking platform — FastAPI, React 19, PostgreSQL, Redis, Celery, with CI security scanning |
+| [tcg-price-tracker](https://pullfolio.app) | Full-stack TCG price tracking platform — FastAPI, React 19, PostgreSQL, Redis, Celery, with CI security scanning |
 | [streeteasy-monitor](https://github.com/tungcodeforfun/streeteasy-monitor) | NYC rental listing monitor — Playwright automation, GraphQL interception, Flask + HTMX dashboard |
 
 ## Links
